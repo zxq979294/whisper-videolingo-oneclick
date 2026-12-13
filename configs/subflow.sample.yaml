@@ -1,0 +1,23 @@
+# OpenPack-CN SubFlow-OneClick 配置样板
+# 请勿将真实 API Key 提交至公开仓库；仅在本地 WebUI 面板中填写。
+
+asr:
+  # 可选：faster-whisper（多语种外语首选） 或 funasr-sensevoice（纯中文极速首选）
+  engine: faster-whisper
+  model_name: large-v3-turbo
+  # 6G/8G 显存推荐 int8_float16；12G+ 显存可用 float16；纯 CPU 用 int8
+  compute_type: int8_float16
+  vad_filter: true
+  model_cache_dir: "./models_asr"
+
+funasr:
+  model_id: "iic/SenseVoiceSmall"
+  source: "modelscope"
+
+videolingo:
+  # 翻译润色按需在本地填入低价兼容 OpenAI 接口（如 DeepSeek / 硅基流动），此处留空占位
+  llm_base_url: "https://api.deepseek.com/v1"
+  llm_model: "deepseek-chat"
+  llm_api_key: ""
+  max_subtitle_line_length: 22
+  target_language: "简体中文"

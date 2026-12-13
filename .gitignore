@@ -1,0 +1,22 @@
+# Never commit large archives, embedded runtimes, models, media outputs, or API keys!
+python_embed/
+models_asr/
+ffmpeg_bin/
+output/
+*.7z
+*.zip
+*.tar.gz
+*.mp4
+*.mkv
+*.wav
+*.mp3
+*.bin
+*.pt
+*.pth
+*.safetensors
+.env
+*cookie*
+*token*
+*secret*
+__pycache__/
+.DS_Store
